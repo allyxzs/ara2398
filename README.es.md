@@ -14,7 +14,9 @@ Dibuja un mapa de manzana con leyenda y flecha norte.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2398/actions).
 
